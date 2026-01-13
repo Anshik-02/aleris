@@ -1,0 +1,16 @@
+# Python backend
+flask/venv/
+flask/__pycache__/
+flask/.env
+flask/*.env
+flask/.pytest_cache/
+
+# Frontend (Next.js)
+my_app/node_modules/
+my_app/.next/
+my_app/.env
+my_app/.env.local
+
+# General
+*.pyc
+.DS_Store
