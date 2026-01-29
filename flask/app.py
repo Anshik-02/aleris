@@ -25,7 +25,6 @@ def predict_heart():
 
         probability = heart_model.predict_proba(df)[0][1]
         prediction = int(probability >= 0.5)
-
         advice = generate_wellness_summary(data, prediction, round(probability * 100, 2), "heart")
 
         return jsonify({
@@ -54,18 +53,18 @@ def predict_kidney():
         probability = kidney_model.predict_proba(df)[0][1]
         prediction = int(probability >= 0.5)
 
-        # advice = generate_wellness_summary(
-        #     patient_data=data,
-        #     probability=probability,
-        #     prediction=prediction,
-        #     model_type="kidney"
-        # )
+        advice = generate_wellness_summary(
+            patient_data=data,
+            probability=probability,
+            prediction=prediction,
+            model_type="kidney"
+        )
 
         return jsonify({
             "model": "kidney_disease",
             "prediction": prediction,
             "probability": f"{round(float(probability) * 100, 2)}%",
-            "advice": "Wellness summary disabled for now"
+            "advice": advice
         })
 
     except Exception as e:

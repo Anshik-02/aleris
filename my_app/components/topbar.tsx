@@ -40,18 +40,7 @@ const Topbar = () => {
         </div>
 
 
-        <div>
-          <SignedOut>
-            <SignInButton>
-              <button className="cursor-pointer border border-zinc-400 text-zinc-500 rounded-lg px-4 py-2 hover:text-rose-400 hover:bg-white/10 hover:shadow-[0_0_20px_rgba(244,63,94,0.3)] transition-all duration-200">
-                Sign In
-              </button>
-            </SignInButton>
-          </SignedOut>
-          <SignedIn>
-            <UserButton />
-          </SignedIn>
-        </div>
+
 
       </div>
     </div>
